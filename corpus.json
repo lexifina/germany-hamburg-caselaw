@@ -1,0 +1,15 @@
+{
+  "corpus": "de/hamburg/caselaw",
+  "path": "germany/hamburg/caselaw",
+  "name": "Hamburg published court decisions",
+  "language": "de",
+  "history": "as-enacted",
+  "scope": "selected-acts",
+  "acts": 3611,
+  "history_from": "2010-01-04",
+  "record_to": "2018-11-08",
+  "checked_on": "2026-11-12",
+  "future_branch": "future",
+  "publisher": "Behörde für Justiz und Verbraucherschutz, Freie und Hansestadt Hamburg",
+  "record_note": "3611 of 12399 decisions listed in the publisher sitemap are included here; the site itself publishes a selected set of decisions, not every court decision. Image-bearing items and parsing exceptions are held outside this repository."
+}

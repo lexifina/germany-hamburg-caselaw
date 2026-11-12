@@ -1,0 +1,1 @@
+Decision text and metadata: Landesrecht Hamburg, Freie und Hansestadt Hamburg, Behörde für Justiz und Verbraucherschutz. Technical implementation of the source service: juris GmbH. Source: https://www.landesrecht-hamburg.de/.
